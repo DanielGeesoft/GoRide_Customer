@@ -1,0 +1,85 @@
+{
+  "project_info": {
+    "project_number": "1074829733936",
+    "firebase_url": "https://taxi-mota-b1775-default-rtdb.firebaseio.com",
+    "project_id": "taxi-mota-b1775",
+    "storage_bucket": "taxi-mota-b1775.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1074829733936:android:5e6c2bad8384628f9fbdf5",
+        "android_client_info": {
+          "package_name": "com.effortexglobal.motoka"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1074829733936-m9q1mtni802b61nk7028cjcv3ccv0ctd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.effortexglobal.motoka",
+            "certificate_hash": "d62224785d15ff6500a5b04cd95e485cc15de708"
+          }
+        },
+        {
+          "client_id": "1074829733936-clmhn73v6vllurbs408kpsf2p5evtno0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIszEeX7WtuR5FLwB4tBaWI6WcdWoa6ZU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1074829733936-clmhn73v6vllurbs408kpsf2p5evtno0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1074829733936:android:7b212ded18eb635f9fbdf5",
+        "android_client_info": {
+          "package_name": "com.effortexglobal.motoka.driver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1074829733936-t2o8qodb0jn7t4g2jicdckt6octqu9c8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.effortexglobal.motoka.driver",
+            "certificate_hash": "d62224785d15ff6500a5b04cd95e485cc15de708"
+          }
+        },
+        {
+          "client_id": "1074829733936-clmhn73v6vllurbs408kpsf2p5evtno0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIszEeX7WtuR5FLwB4tBaWI6WcdWoa6ZU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1074829733936-clmhn73v6vllurbs408kpsf2p5evtno0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
